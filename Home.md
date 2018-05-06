@@ -1,6 +1,7 @@
 ## 插件使用说明
-### 1.下载chrome浏览器、插件 [_My_Weibo.crx](_My_Weibo.crx)
-我的浏览器会提示危险文件，不用理会它，点继续下载
+### 1.下载
+ - [chrome浏览器](https://www.baidu.com/s?ie=UTF-8&wd=chrome%E6%B5%8F%E8%A7%88%E5%99%A8)
+ - 插件文件 [_My_Weibo.crx](_My_Weibo.crx)（我的浏览器会提示危险文件，不用理会它，点继续下载）
 
 ### 2.使用插件
 浏览器地址栏输入[chrome://extensions/](chrome://extensions/)，把刚才下载下来的 `_My_Weibo.crx` 拖进这个页面，右上角会出现插件图标，如图：
