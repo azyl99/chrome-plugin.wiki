@@ -15,7 +15,7 @@
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/_My_Weibo/images/to_single_page.png"/> </div>
 
 #### 3.2. 回复评论：
-在点进需要操作的微博的页面之后，再点击需要回复的评论，展开到出现评论框为止，然后就可以回复评论了，如图：
+在点进需要操作的微博的页面之后，再点击需要回复的评论，展开到出现评论框为止，然后就可以使用插件回复评论了，如图：
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/_My_Weibo/images/reply.png"/> </div>
 
 ### 4. 截图
@@ -25,4 +25,4 @@
 ### 5. 其他说明
  - 短时间内大量操作微博号会被限制，需要手动解除限制。正确回答两个好友头像和id的对应关系就可以即时解除限制，所以不用担心被封号。
  - 如果懒得总是手动解除帐号限制，那么请把时间间隔设置久一点。
- - 使用过程中如果出现问题，请F12打开浏览器控制台console，然后**把错误截图**（不然不知道怎么处理）报issue，或者直接私信我微博
+ - 使用过程中如果出现问题，请F12打开浏览器控制台console，**重现错误并截图**，然后把截图报issue，或者直接私信我微博
