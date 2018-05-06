@@ -12,9 +12,13 @@
 需要点进**某个人的主页**（[个人主页示例](https://weibo.com/u/6049590367?from=myfollow_all&is_all=1#1525616737318)），再点击那条微博的评论图标使这条微博在当前页面展开，如图：
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/comment.png"/> </div>
 
+最后点击右上角的插件，设置评论内容和评论间隔，就可以评论/转发了
+
 #### 3.2. 回复评论：
 需要点进**评论所在的微博的页面**，[微博页面示例](https://weibo.com/6049590367/Gfm4rkBZG?from=page_1005056049590367_profile&wvr=6&mod=weibotime&type=comment#_rnd1525616939958)，再点击需要回复的评论，展开到出现评论框为止，如图：
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/reply.png"/> </div>
+
+最后点击右上角的插件，设置评论内容和评论间隔，就可以回复了
 
 ### 4. 以下为数量为20条，间隔为1毫秒的评论截图：
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/excample.png"/> </div>
