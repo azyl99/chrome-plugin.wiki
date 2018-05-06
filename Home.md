@@ -12,7 +12,7 @@
 点进需要操作的微博的页面（[微博页面示例](https://weibo.com/6049590367/Gfm4rkBZG?from=page_1005056049590367_profile&wvr=6&mod=weibotime&type=comment#_rnd1525616939958)）,然后点击右上角的插件，设置评论内容、评论次数和间隔，就可以评论/转发了
 
 #### 3.2. 回复评论：
-在点进点进需要操作的微博的页面之后，再点击需要回复的评论，展开到出现评论框为止，如图：
+在点进需要操作的微博的页面之后，再点击需要回复的评论，展开到出现评论框为止，然后就可以回复评论了，如图：
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/reply.png"/> </div>
 
 ### 4. 截图
