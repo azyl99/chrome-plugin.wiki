@@ -14,6 +14,8 @@
 
 最后点击右上角的插件，设置评论内容和评论间隔，就可以评论/转发了
 
+官方吐槽：为什么要搞那么麻烦呢？因为一开始没有想要添加回复功能，所以直接在个人主页上进行，然后写完代码就懒得改了٩(๑´3｀๑)۶
+
 #### 3.2. 回复评论：
 需要点进**评论所在的微博的页面**（[微博页面示例](https://weibo.com/6049590367/Gfm4rkBZG?from=page_1005056049590367_profile&wvr=6&mod=weibotime&type=comment#_rnd1525616939958)），再点击需要回复的评论，展开到出现评论框为止，如图：
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/reply.png"/> </div>
