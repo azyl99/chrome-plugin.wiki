@@ -3,7 +3,6 @@
  - 浏览器地址栏输入`chrome://extensions/`，把 `_My_Weibo.crx` 拖进这个页面，右上角会出现插件图标，如图：
 
 <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/plugin.png" />
-![](images/plugin.png)
  - 打开微博并登录微博帐号，才可以进行以下操作
   - 评论/转发微博：需要点进**某个人的主页**（[个人主页示例](https://weibo.com/u/6049590367?from=myfollow_all&is_all=1#1525616737318)），再点击那条微博的评论图标使这条微博在当前页面展开，如图：
 
