@@ -4,13 +4,14 @@
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/plugin.png"/> </div>
  
 ### 3.打开微博并登录微博帐号，才可以进行下面的操作
-评论/转发微博：需要点进**某个人的主页**（[个人主页示例](https://weibo.com/u/6049590367?from=myfollow_all&is_all=1#1525616737318)），再点击那条微博的评论图标使这条微博在当前页面展开，如图：
+#### 3.1. 评论/转发微博：
+需要点进**某个人的主页**（[个人主页示例](https://weibo.com/u/6049590367?from=myfollow_all&is_all=1#1525616737318)），再点击那条微博的评论图标使这条微博在当前页面展开，如图：
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/comment.png"/> </div>
 
-#### 3.1. 回复评论：
+#### 3.2. 回复评论：
 需要点进**这条微博的页面**,[微博页面示例](https://weibo.com/6049590367/Gfm4rkBZG?from=page_1005056049590367_profile&wvr=6&mod=weibotime&type=comment#_rnd1525616939958)），再点击需要回复的评论，展开到出现评论框为止，如图：
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/reply.png"/> </div>
 
-#### 3.2. 以下为数量为20条，间隔为1毫秒的评论截图：
+### 4. 以下为数量为20条，间隔为1毫秒的评论截图：
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/excample.png"/> </div>
 
