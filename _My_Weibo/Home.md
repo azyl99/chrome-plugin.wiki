@@ -1,4 +1,4 @@
-## 插件使用说明
+## 微博自动转发评论插件使用说明
 ### 1.下载
  - [chrome浏览器](https://www.baidu.com/s?ie=UTF-8&wd=chrome%E6%B5%8F%E8%A7%88%E5%99%A8)。其他浏览器比如360浏览器可能也可以，没有测试过。
  - 插件 [_My_Weibo.crx](_My_Weibo/_My_Weibo.crx)。我的浏览器会提示危险文件，不用理会它，点继续下载。
