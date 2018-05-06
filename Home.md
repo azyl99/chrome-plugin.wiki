@@ -20,7 +20,8 @@
 
 最后点击右上角的插件，设置评论内容和评论间隔，就可以回复了
 
-### 4. 以下为数量为20条，间隔为1毫秒的评论截图（间隔时间过短，微博服务器的处理顺序不严格，所以是乱序）：
+### 4. 截图
+以下为数量为20条，间隔为1毫秒的评论截图（间隔时间过短，微博服务器的处理顺序不严格，所以是乱序）：
 <div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/images/excample.png"/> </div>
 
 ### 5. 其他说明
