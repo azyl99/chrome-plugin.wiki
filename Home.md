@@ -2,5 +2,5 @@
  - 下载chrome浏览器、插件 [_My_Weibo.crx](_My_Weibo.crx)
  - 浏览器地址栏输入`chrome://extensions/`，把 `_My_Weibo.crx` 拖进这个页面，右上角会出现插件图标
  - 打开微博并登录微博帐号，才可以进行以下操作
-  - 评论/转发微博：需要点进××某个人的主页××（[个人主页示例](https://weibo.com/u/6049590367?from=myfollow_all&is_all=1#1525616737318)），再点击那条微博的评论图标使这条微博在当前页面展开，如图：
-  - 回复评论：需要点进××这条微博的页面××,[微博页面示例](https://weibo.com/6049590367/Gfm4rkBZG?from=page_1005056049590367_profile&wvr=6&mod=weibotime&type=comment#_rnd1525616939958)），再点击需要回复的评论，展开到出现评论框为止，如图所示：
+  - 评论/转发微博：需要点进**某个人的主页**（[个人主页示例](https://weibo.com/u/6049590367?from=myfollow_all&is_all=1#1525616737318)），再点击那条微博的评论图标使这条微博在当前页面展开，如图：[](images/comment.png)
+  - 回复评论：需要点进**这条微博的页面**,[微博页面示例](https://weibo.com/6049590367/Gfm4rkBZG?from=page_1005056049590367_profile&wvr=6&mod=weibotime&type=comment#_rnd1525616939958)），再点击需要回复的评论，展开到出现评论框为止，如图：[](images/reply.png)
