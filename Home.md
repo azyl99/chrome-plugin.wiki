@@ -20,7 +20,7 @@
 
 ### 4. 截图
 以下为数量为20条，间隔为1毫秒的评论截图（间隔时间过短，微博服务器的处理顺序不严格，所以是乱序）：
-<div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/_My_Weibo/images/excample.png"/> </div>
+<div align='center'> <img src="https://raw.githubusercontent.com/wiki/azyl99/chrome-plugin/_My_Weibo/images/excampe.png"/> </div>
 
 ### 5. 其他说明
  - 为了避开微博的十分钟之内不能发布相同内容的限制，评论的内容后面会自动加上数字序号
